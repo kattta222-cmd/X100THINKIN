@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">X100THINKIN</title>
+  <desc id="desc">Geometric X100 monogram</desc>
+  <rect width="128" height="128" rx="24" fill="#111827"/>
+  <path d="M28 30 64 64 28 98M100 30 64 64l36 34" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="64" cy="64" r="11" fill="#fff"/>
+  <path d="M64 14v18M64 96v18M14 64h18M96 64h18" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+</svg>

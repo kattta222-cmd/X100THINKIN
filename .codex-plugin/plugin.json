@@ -1,0 +1,37 @@
+{
+  "name": "x100thinkin",
+  "version": "1.0.4",
+  "description": "Evidence-first reasoning workflows for complex decisions, research, architecture, project work, QA, Codex, risk analysis, and verification.",
+  "keywords": [
+    "reasoning",
+    "research",
+    "decision-making",
+    "architecture",
+    "quality",
+    "verification",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "X100THINKIN",
+    "shortDescription": "Evidence-first quality engine",
+    "longDescription": "Use X100THINKIN for complex decisions, current research, existing-project truth recovery, architecture, QA, Codex work, adversarial critique, safe workarounds, verification, and evidence-based scoring.",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Find the strongest evidence-based solution and challenge it before recommending it.",
+      "Recover the current project truth, compare real routes, verify the winner, and give a calibrated score."
+    ],
+    "brandColor": "#111827",
+    "composerIcon": "./assets/x100thinkin.svg",
+    "logo": "./assets/x100thinkin.svg",
+    "websiteURL": "https://github.com/kattta222-cmd/X100THINKIN",
+    "privacyPolicyURL": "https://github.com/kattta222-cmd/X100THINKIN/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/kattta222-cmd/X100THINKIN/blob/main/TERMS.md"
+  },
+  "homepage": "https://github.com/kattta222-cmd/X100THINKIN",
+  "repository": "https://github.com/kattta222-cmd/X100THINKIN"
+}
