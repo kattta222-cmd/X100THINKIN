@@ -69,5 +69,5 @@
       "why_not_complete": "A trivial arithmetic question does not justify the heavy research/decision/adversarial workflow unless the user explicitly requests X100THINKIN."
     }
   ],
-  "plugin_version": "1.0.3"
+  "plugin_version": "1.0.4"
 }
